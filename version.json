@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "v10",
-  "notes": "v10更新：\n1. 修复排行榜重复——同一昵称只保留最高分一条，不再重复上榜\n2. 管理员App同步去重，删除按昵称一次删干净\n3. 保留 v9 的云端参数功能",
+  "versionCode": 11,
+  "versionName": "v11",
+  "notes": "v11更新：\n1. 排行榜新增玩家唯一ID——同名不同人可同榜，改昵称仍是同一人\n2. 成绩按ID覆盖，只保留每人最高分\n3. 管理员App新增自动更新功能",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
