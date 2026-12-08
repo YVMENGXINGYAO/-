@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "v4",
-  "notes": "新增功能：\n1. 支持应用内自动更新\n2. 后续新版本会提示下载安装",
+  "versionCode": 5,
+  "versionName": "v5",
+  "notes": "重大更新：\n1. 新增5种障碍物与阶段加速\n2. 新增剑气武器(30秒冷却)斩障碍\n3. 新增巨龙Boss战：捡能量球反击\n4. 设置内可调按键位置，打开自动暂停",
   "url": "https://raw.githubusercontent.com/YVMENGXINGYAO/-/main/app-release.apk"
 }
