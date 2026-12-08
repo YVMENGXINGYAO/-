@@ -1,0 +1,6 @@
+{
+  "versionCode": 4,
+  "versionName": "v4",
+  "notes": "新增功能：\n1. 支持应用内自动更新\n2. 后续新版本会提示下载安装",
+  "url": "https://raw.githubusercontent.com/YVMENGXINGYAO/-/main/app-release.apk"
+}
