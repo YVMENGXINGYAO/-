@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "v8",
-  "notes": "v8更新（重要·请更新）：\n1. 修复更新提示收不到的问题：检查改为多来源备用，每次进游戏都检查\n2. 设置里「检查版本」按钮现在会直接弹出更新窗口，可一键安装\n3. 游戏内保留 v7 的血条、疾风模式、BOSS 新节奏\n建议所有人均更新到此版，之后即可正常收到自动更新提示。",
+  "versionCode": 9,
+  "versionName": "v9",
+  "notes": "v9更新：\n1. 新增云端可调参数——管理员App改速度/血量/BOSS/疾风等18项，玩家无需更新游戏即生效\n2. 游戏启动读取云端配置，断网自动用默认值离线可玩\n3. 管理员App：可视化调参、查看排行榜、删除单条、一键清空\n建议安装「雨梦管理员」App 后即可随时调整游戏难度。",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
