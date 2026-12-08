@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "v5",
-  "notes": "重大更新：\n1. 新增5种障碍物与阶段加速\n2. 新增剑气武器(30秒冷却)斩障碍\n3. 新增巨龙Boss战：捡能量球反击\n4. 设置内可调按键位置，打开自动暂停",
+  "versionCode": 6,
+  "versionName": "v6",
+  "notes": "v6更新：\n1. 新增排行榜模式（填昵称，成绩联网排名）\n2. 新增金币钱包+商店（武器/道具/皮肤即将推出）\n3. 设置内新增版本自检按钮，显示当前版本\n4. 修复版本号显示",
   "url": "https://raw.githubusercontent.com/YVMENGXINGYAO/-/main/app-release.apk"
 }
