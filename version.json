@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "v9",
-  "notes": "v9更新：\n1. 新增云端可调参数——管理员App改速度/血量/BOSS/疾风等18项，玩家无需更新游戏即生效\n2. 游戏启动读取云端配置，断网自动用默认值离线可玩\n3. 管理员App：可视化调参、查看排行榜、删除单条、一键清空\n建议安装「雨梦管理员」App 后即可随时调整游戏难度。",
+  "versionCode": 10,
+  "versionName": "v10",
+  "notes": "v10更新：\n1. 修复排行榜重复——同一昵称只保留最高分一条，不再重复上榜\n2. 管理员App同步去重，删除按昵称一次删干净\n3. 保留 v9 的云端参数功能",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
