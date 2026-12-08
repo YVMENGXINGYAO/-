@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "v7",
-  "notes": "v7更新：\n1. 新增血条：受伤扣血、短暂无敌闪避、脱险后缓慢回血\n2. 新增疾风模式：得分翻倍、速度更快\n3. 调整节奏：每2000分提速一档，5000分才进BOSS\n4. 修复排行榜无法填昵称（改游戏内输入框）\n5. 修复设置里版本检查失败（多来源备用）",
+  "versionCode": 8,
+  "versionName": "v8",
+  "notes": "v8更新（重要·请更新）：\n1. 修复更新提示收不到的问题：检查改为多来源备用，每次进游戏都检查\n2. 设置里「检查版本」按钮现在会直接弹出更新窗口，可一键安装\n3. 游戏内保留 v7 的血条、疾风模式、BOSS 新节奏\n建议所有人均更新到此版，之后即可正常收到自动更新提示。",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
