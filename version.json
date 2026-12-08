@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "v11",
-  "notes": "v11更新：\n1. 排行榜新增玩家唯一ID——同名不同人可同榜，改昵称仍是同一人\n2. 成绩按ID覆盖，只保留每人最高分",
+  "versionCode": 12,
+  "versionName": "v12",
+  "notes": "v12更新：\n1. 主页面新增「设置」入口\n2. 模式里的「自己跑」更名为「普通模式」",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
