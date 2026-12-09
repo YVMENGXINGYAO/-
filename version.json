@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "v16",
-  "notes": "v16更新：\\n1. 商店上架「奶龙皮肤」（黄色圆胖角色·绿眼·抱臂），可用金币购买或切换\\n2. 新增皮肤定价：管理员可设置皮肤金币价格（填0免费）\\n3. 管理员v4同步更新（定价面板+绳子参数补全）",
+  "versionCode": 17,
+  "versionName": "v17",
+  "notes": "v17更新：\\n1. 商店上架「奶龙皮肤」（黄色圆胖角色·绿眼·抱臂微笑），可用金币购买或随时切换\\n2. 管理员可设置皮肤金币价格（填0免费送）\\n3. 管理员同步升级v4（新增定价面板、补全绳子参数）",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
