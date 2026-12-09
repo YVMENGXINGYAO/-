@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "v15",
-  "notes": "v15更新：\\n1. 游戏排行榜页面隐藏玩家ID尾号（数据仍保留，仅管理员端可见完整ID）",
+  "versionCode": 16,
+  "versionName": "v16",
+  "notes": "v16更新：\\n1. 商店上架「奶龙皮肤」（黄色圆胖角色·绿眼·抱臂），可用金币购买或切换\\n2. 新增皮肤定价：管理员可设置皮肤金币价格（填0免费）\\n3. 管理员v4同步更新（定价面板+绳子参数补全）",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
