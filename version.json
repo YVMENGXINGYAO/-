@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "v14",
-  "notes": "v14更新：\\n1. 排行榜每条成绩显示上传时间（月-日 时:分）\\n2. 新增本地最高分保险，防止高分被低分覆盖丢失",
+  "versionCode": 15,
+  "versionName": "v15",
+  "notes": "v15更新：\\n1. 游戏排行榜页面隐藏玩家ID尾号（数据仍保留，仅管理员端可见完整ID）",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
