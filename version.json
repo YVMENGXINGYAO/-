@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "v17",
-  "notes": "v17更新：\n1. 商店上架「奶龙皮肤」（黄色圆胖角色·绿眼·抱臂微笑），可用金币购买或随时切换",
+  "versionCode": 18,
+  "versionName": "v18",
+  "notes": "v18更新：\\n1. 改进翻滚动作手感：翻滚加入缓动，不再生硬匀速\\n2. 绳子下翻改为真正翻滚至倒立并倒挂在绳下，上翻再翻回绳上正立\\n3. 奶龙四肢重做为圆润实体建模，去掉火柴人骨架感",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
