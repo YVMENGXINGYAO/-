@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "v3",
-  "notes": "管理员v3：\n1. 新增自动更新功能，打开App自动检查新版本\n2. 排行榜显示玩家ID，支持同名不同人\n3. 删除成绩按ID一次删干净",
+  "versionCode": 4,
+  "versionName": "v4",
+  "notes": "管理员v4：\n1. 新增商店定价：可设置奶龙皮肤金币价格（填0免费）\n2. 补全绳子地形参数调节（间隔/长度/伤害）",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/admin.apk"
 }
