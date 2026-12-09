@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "v18.1",
-  "notes": "v18.1更新：\\n1. 修复暂停体验：暂停界面新增「继续游戏」「返回菜单」按钮\\n2. 修复绳子地形二段跳绕大圈的问题\\n3. 绳子障碍改为绳上电墙与绳下尖刺两类，下翻倒挂可躲绳上电墙\\n4. 地面/绳索/BOSS 场景切换增加渐变过渡，不再突兀\\n5. BOSS 战渐入登场，且只在屏幕右侧活动\\n6. 修复版本号显示卡在旧版本的问题",
+  "versionCode": 20,
+  "versionName": "v18.2",
+  "notes": "v18.2更新：\\n1. 商店改版，分为「皮肤」和「武器」两个分类\\n2. 切换分类即可查看和购买对应物品，商品卡放大更清晰",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
