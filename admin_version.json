@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "v5",
-  "notes": "管理员v5：\\n1. 新增编辑商店物品名称与简介（皮肤/奥润吉）\\n2. 新增奥润吉武器定价\\n3. 新增兑换码管理：金币/皮肤/奥润吉/全部解锁，可记录使用人",
+  "versionCode": 6,
+  "versionName": "v5.1",
+  "notes": "管理员v5.1：\\n1. 商店商品名称与简介编辑取消字数限制\\n2. 兑换码新增「可使用次数」设置，可限制领取人次",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/admin.apk"
 }
