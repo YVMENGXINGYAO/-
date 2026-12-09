@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "v12",
-  "notes": "v12更新：\n1. 主页面新增「设置」入口\n2. 模式里的「自己跑」更名为「普通模式」",
+  "versionCode": 13,
+  "versionName": "v13",
+  "notes": "v13更新：\\n1. 绳子地形不再只在Boss战出现，普通跑酷也会进入绳子段\\n2. 绳子上按翻键后保持下翻悬挂奔跑，不会自动翻回（按跳跃键翻回）\\n3. 新增绳子障碍：横贯上下，下翻和上跳都躲不开，用剑气斩掉或硬闯",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
