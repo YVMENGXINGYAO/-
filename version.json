@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "v18.2",
-  "notes": "v18.2更新：\\n1. 商店改版，分为「皮肤」和「武器」两个分类\\n2. 切换分类即可查看和购买对应物品，商品卡放大更清晰",
+  "versionCode": 21,
+  "versionName": "v18.3",
+  "notes": "v18.3更新：\\n1. 装备奥润吉后角色手里换成橘子，换回剑时恢复\\n2. 兑换码支持设置可使用次数，可限制领取人次\\n3. 商店商品简介支持更长文字显示",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
