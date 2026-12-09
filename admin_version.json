@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "v5.1",
-  "notes": "管理员v5.1：\\n1. 商店商品名称与简介编辑取消字数限制\\n2. 兑换码新增「可使用次数」设置，可限制领取人次",
+  "versionCode": 7,
+  "versionName": "v5.2",
+  "notes": "管理员v5.2：\\n1. 兑换码奖励类型新增「童蕊角色」\\n2. 兑换码说明同步更新",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/admin.apk"
 }
