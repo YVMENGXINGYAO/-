@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "v13",
-  "notes": "v13更新：\\n1. 绳子地形不再只在Boss战出现，普通跑酷也会进入绳子段\\n2. 绳子上按翻键后保持下翻悬挂奔跑，不会自动翻回（按跳跃键翻回）\\n3. 新增绳子障碍：横贯上下，下翻和上跳都躲不开，用剑气斩掉或硬闯",
+  "versionCode": 14,
+  "versionName": "v14",
+  "notes": "v14更新：\\n1. 排行榜每条成绩显示上传时间（月-日 时:分）\\n2. 新增本地最高分保险，防止高分被低分覆盖丢失",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
