@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "v18.4",
-  "notes": "v18.4更新：\\n1. 新增玩家改名功能，首次免费\\n2. 之后每次改名消耗500金币\\n3. 改名只改显示昵称，玩家ID和历史成绩保持不变",
+  "versionCode": 23,
+  "versionName": "v18.6",
+  "notes": "v18.6更新：\\n1. 童蕊形象全面优化：身材更纤细、面部更精致、换上黄色连衣裙\\n2. 新增角色图鉴，可查看已解锁角色\\n3. 修复昵称查重与场景切换跳跃问题",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
