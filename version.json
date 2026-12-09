@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "v18",
-  "notes": "v18更新：\\n1. 改进翻滚动作手感：翻滚加入缓动，不再生硬匀速\\n2. 绳子下翻改为真正翻滚至倒立并倒挂在绳下，上翻再翻回绳上正立\\n3. 奶龙四肢重做为圆润实体建模，去掉火柴人骨架感",
+  "versionCode": 19,
+  "versionName": "v18.1",
+  "notes": "v18.1更新：\\n1. 修复暂停体验：暂停界面新增「继续游戏」「返回菜单」按钮\\n2. 修复绳子地形二段跳绕大圈的问题\\n3. 绳子障碍改为绳上电墙与绳下尖刺两类，下翻倒挂可躲绳上电墙\\n4. 地面/绳索/BOSS 场景切换增加渐变过渡，不再突兀\\n5. BOSS 战渐入登场，且只在屏幕右侧活动\\n6. 修复版本号显示卡在旧版本的问题",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
