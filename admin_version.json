@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "v4",
-  "notes": "管理员v4：\n1. 新增商店定价：可设置奶龙皮肤金币价格（填0免费）\n2. 补全绳子地形参数调节（间隔/长度/伤害）",
+  "versionCode": 5,
+  "versionName": "v5",
+  "notes": "管理员v5：\\n1. 新增编辑商店物品名称与简介（皮肤/奥润吉）\\n2. 新增奥润吉武器定价\\n3. 新增兑换码管理：金币/皮肤/奥润吉/全部解锁，可记录使用人",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/admin.apk"
 }
