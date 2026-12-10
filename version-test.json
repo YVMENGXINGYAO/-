@@ -1,1 +1,6 @@
-{"versionCode": 23, "versionName": "v18.6", "notes": "initial", "url": "x"}
+{
+  "versionCode": 24,
+  "versionName": "v18.7",
+  "notes": "端到端测试公告\\n第2行",
+  "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
+}
