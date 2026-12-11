@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "v5.2",
-  "notes": "管理员v5.2：\\n1. 兑换码奖励类型新增「童蕊角色」\\n2. 兑换码说明同步更新",
+  "versionCode": 8,
+  "versionName": "v5.3",
+  "notes": "管理员v5.3：\\n1. 账号管理：查看所有账号登录密码与二级密码原文，支持重置/删除\\n2. 安全设置：注册邀请码、注册审核开关、输错次数与冷却分钟可调\\n3. 分级自动审批：宽松/均衡/严格三档，正常玩家自动通过、可疑转人工\\n4. 异常记录：密码错误/账号锁定实时上报，可标记处理或清空\\n5. 账号卡新增审核批准、解除锁定、审批依据展示",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/admin.apk"
 }
