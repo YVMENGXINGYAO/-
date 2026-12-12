@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "v18.9",
-  "notes": "v18.9更新：\\n1. 新增免安装热更新能力，后续小更新无需重装APK，重启即可生效\\n2. 存档增加数据迁移与异常保护，坏数据不再导致游戏异常\\n3. 优化更新稳定性",
+  "versionCode": 28,
+  "versionName": "v19.1",
+  "notes": "v19.1更新：\\n1. 账号中心改版：用户中心改为浮层小窗口，不再整体跳转\\n2. 登录页精简为单一登录入口，点击后可选账号登录或游客登录\\n3. 其他登录独立页面：注册新账号 / 游客登录\\n4. 注册改为3步向导（账号信息→密保设置→可选设置），新增确认密码校验\\n5. 左上角小回退 + 底部返回，排版更宽松",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
