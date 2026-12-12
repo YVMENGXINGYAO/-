@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "v18.8",
-  "notes": "v18.8更新：\\n1. 优化更新下载：新增多个加速镜像，下载失败自动重试\\n2. 延长下载超时时间，提升弱网环境更新成功率\\n3. 增加安装包完整性校验，避免下载到损坏文件",
+  "versionCode": 26,
+  "versionName": "v18.9",
+  "notes": "v18.9更新：\\n1. 新增免安装热更新能力，后续小更新无需重装APK，重启即可生效\\n2. 存档增加数据迁移与异常保护，坏数据不再导致游戏异常\\n3. 优化更新稳定性",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
 }
