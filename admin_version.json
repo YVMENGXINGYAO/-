@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "v5.4",
-  "notes": "管理员v5.4：\\n1. GitHub 同步失败不再阻断发布，改为容错提示\\n2. 发布结果提示更清晰：玩家端生效与 GitHub 同步状态分别显示",
-  "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/admin.apk"
+  "versionCode": 10,
+  "versionName": "v5.5",
+  "notes": "管理员 v5.5：\\n1. 新增 HTML 热更新基座：管理员界面再更新可免安装，下次启动生效\\n2. 移除源码中硬编码的 GitHub token，消除泄露风险",
+  "url": "https://github.com/YVMENGXINGYAO/-/releases/download/admin-v5.5/admin.apk"
 }
