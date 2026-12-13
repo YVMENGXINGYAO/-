@@ -1,5 +1,5 @@
 {
-  "versionCode": 28,
+  "versionCode": 29,
   "versionName": "v20.0",
   "notes": "v20.0更新：\\n1. 全设备自适应：修复横屏左侧黑边，画面铺满整块屏幕\\n2. 适配刘海屏/挖孔屏、折叠屏及各类全面屏设备\\n3. 切后台、锁屏、横竖屏切换后自动重新铺满\\n4. 内置最新游戏内容：背包系统、设置面板切换账号、账号中心精简、抽卡奖励类型修正等",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/app-release.apk"
