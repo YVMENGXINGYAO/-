@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "v5.6",
-  "notes": "管理员端 v5.6：新增成就配置、登录页与主推角色配置，修复成就保存",
+  "versionCode": 12,
+  "versionName": "v5.7",
+  "notes": "管理员端 v5.7：界面适配优化",
   "url": "https://github.com/YVMENGXINGYAO/-/releases/latest/download/admin.apk"
 }
